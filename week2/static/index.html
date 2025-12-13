@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEEK 2 ASSIGNMENT</title>
+</head>
+<body>
+    <h1>Hello World. This is my week 2 Assignment!</h1>
+   <h2>WELCOME</h2>
+
+
+
+   <hr><hr>
+    <h3>SUBMIT USER DETAILS</h3>
+    <form action="/user" method="POST">
+        <label for="name">Username:</label>
+        <input type="text" id="name"  name="userName" required> <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email"  id="email"  name="userEmail"  required><br><br>
+
+        <button type="submit">SUBMIT</button>
+    </form>
+
+
+
+    <hr><hr>
+    <h3>SEARCH USERS WITH ID STARTING FROM 1 TO 10</h3>
+    <form action="/user/search" method="GET">
+        <label for="id">Enter User ID (1-10):</label>
+        <input type="number" id="id" name="userId" min="1" max="10" required>
+        <button type="submit">SEARCH</button>
+    </form>
+</body>
+</html>
