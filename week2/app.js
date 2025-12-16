@@ -43,7 +43,7 @@ const users = {
     '6': { id: '6', name: 'Fiona', bio: 'UX Designer' },
     '7': { id: '7', name: 'George', bio: 'Mobile Developer' },
     '8': { id: '8', name: 'Hannah', bio: 'Content Writer' },
-    '9': { id: '9', name: 'Ian', bio: 'Marketing Specialist' },
+    '09': { id: '9', name: 'Ian', bio: 'Marketing Specialist' },
     '10': { id: '10', name: 'Jane', bio: 'Product Manager' }
 };
 
